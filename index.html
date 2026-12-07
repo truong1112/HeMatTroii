@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <!-- Khai báo bảng mã để hiển thị đúng tiếng Việt -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khám phá Hệ Mặt Trời</title>
+
+    <!-- CSS: phần trang trí cho trang web -->
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #0b1026;
+            color: #e8ecf8;
+            line-height: 1.6;
+        }
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(#1b2a5c, #0b1026);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 42px;
+            color: #ffd36b;
+        }
+        nav {
+            text-align: center;
+            background-color: #151d40;
+            padding: 12px;
+            position: sticky;
+            top: 0;
+        }
+        nav a {
+            color: #ffd36b;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        section {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 30px 20px;
+        }
+        h2 {
+            color: #ffd36b;
+            border-bottom: 2px solid #ffd36b;
+            padding-bottom: 6px;
+        }
+        /* Lưới ảnh */
+        .thu-vien-anh {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            justify-content: center;
+        }
+        .thu-vien-anh figure {
+            width: 300px;
+            margin: 0;
+            background-color: #151d40;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .thu-vien-anh img {
+            width: 100%;
+            display: block;
+        }
+        .thu-vien-anh figcaption {
+            padding: 8px;
+            text-align: center;
+            font-size: 14px;
+        }
+        video, iframe {
+            width: 100%;
+            border: none;
+            border-radius: 8px;
+        }
+        iframe {
+            height: 650px;
+            background-color: white;
+        }
+        audio {
+            width: 100%;
+        }
+        /* Bảng thành viên */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #5a6795;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #1b2a5c;
+            color: #ffd36b;
+        }
+        tr:nth-child(even) {
+            background-color: #401523;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #151d40;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ===== PHẦN ĐẦU TRANG ===== -->
+    <header>
+        <h1>KHÁM PHÁ HỆ MẶT TRỜI</h1>
+        <p>Ngôi nhà chung của chúng ta trong vũ trụ bao la</p>
+    </header>
+
+    <!-- Thanh menu: bấm vào để nhảy tới từng phần -->
+    <nav>
+        <a href="#gioi-thieu">Giới thiệu</a>
+        <a href="#hinh-anh">Hình ảnh</a>
+        <a href="#am-thanh">Âm thanh</a>
+        <a href="#video">Video</a>
+        <a href="#tai-lieu">Tài liệu</a>
+        <a href="#thanh-vien">Thành viên</a>
+    </nav>
+
+    <!-- ===== 1. VĂN BẢN: BÀI GIỚI THIỆU ===== -->
+    <section id="gioi-thieu">
+        <h2>1. Giới thiệu về Hệ Mặt Trời</h2>
+        <p>
+            <b>Hệ Mặt Trời</b> là một hệ thống gồm <b>Mặt Trời</b> ở trung tâm và các thiên thể
+            chuyển động xung quanh nó nhờ lực hấp dẫn. Hệ Mặt Trời được hình thành cách đây khoảng
+            <b>4,6 tỉ năm</b> từ một đám mây khí và bụi khổng lồ.
+        </p>
+        <p>
+            Hệ Mặt Trời có <b>8 hành tinh</b>, xếp theo thứ tự từ gần đến xa Mặt Trời là:
+            Sao Thủy, Sao Kim, Trái Đất, Sao Hỏa, Sao Mộc, Sao Thổ, Sao Thiên Vương và Sao Hải Vương.
+            Bốn hành tinh đầu là các <i>hành tinh đất đá</i> có bề mặt rắn, còn bốn hành tinh sau là
+            các <i>hành tinh khí khổng lồ</i>.
+        </p>
+        <p>
+            Ngoài ra, Hệ Mặt Trời còn có các vệ tinh (như Mặt Trăng của Trái Đất), các hành tinh lùn
+            (như Diêm Vương), vành đai tiểu hành tinh và rất nhiều sao chổi. Trong đó, <b>Trái Đất</b>
+            là hành tinh duy nhất được biết đến có sự sống. Tìm hiểu về Hệ Mặt Trời giúp chúng ta hiểu
+            rõ hơn về nguồn gốc của mình và thêm yêu quý, bảo vệ hành tinh xanh.
+        </p>
+    </section>
+
+    <!-- ===== 2. HÌNH ẢNH: 10 ẢNH MINH HỌA ===== -->
+    <section id="hinh-anh">
+        <h2>2. Hình ảnh các thiên thể</h2>
+        <div class="thu-vien-anh">
+            <figure>
+                <img src="images/01-mat-troi.jpg" alt="Mặt Trời">
+                <figcaption>Mặt Trời – ngôi sao trung tâm</figcaption>
+            </figure>
+            <figure>
+                <img src="images/02-sao-thuy.jpg" alt="Sao Thủy">
+                <figcaption>Sao Thủy – hành tinh nhỏ nhất</figcaption>
+            </figure>
+            <figure>
+                <img src="images/03-sao-kim.jpg" alt="Sao Kim">
+                <figcaption>Sao Kim – hành tinh nóng nhất</figcaption>
+            </figure>
+            <figure>
+                <img src="images/04-trai-dat.jpg" alt="Trái Đất">
+                <figcaption>Trái Đất – hành tinh xanh</figcaption>
+            </figure>
+            <figure>
+                <img src="images/05-mat-trang.jpg" alt="Mặt Trăng">
+                <figcaption>Mặt Trăng – vệ tinh của Trái Đất</figcaption>
+            </figure>
+            <figure>
+                <img src="images/06-sao-hoa.jpg" alt="Sao Hỏa">
+                <figcaption>Sao Hỏa – hành tinh Đỏ</figcaption>
+            </figure>
+            <figure>
+                <img src="images/07-sao-moc.jpg" alt="Sao Mộc">
+                <figcaption>Sao Mộc – hành tinh lớn nhất</figcaption>
+            </figure>
+            <figure>
+                <img src="images/08-sao-tho.jpg" alt="Sao Thổ">
+                <figcaption>Sao Thổ – hành tinh có vành đai</figcaption>
+            </figure>
+            <figure>
+                <img src="images/09-sao-thien-vuong.jpg" alt="Sao Thiên Vương">
+                <figcaption>Sao Thiên Vương – hành tinh nằm nghiêng</figcaption>
+            </figure>
+            <figure>
+                <img src="images/10-sao-hai-vuong.jpg" alt="Sao Hải Vương">
+                <figcaption>Sao Hải Vương – hành tinh xa nhất</figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <!-- ===== 3. ÂM THANH ===== -->
+    <section id="am-thanh">
+        <h2>3. Âm thanh</h2>
+        <p>Bản nhạc nền "Giai điệu vũ trụ" – bấm nút ▶ để nghe:</p>
+        <audio controls>
+            <source src="audio/nhac-nen-vu-tru.mp3" type="audio/mpeg">
+            Trình duyệt của bạn không hỗ trợ phát âm thanh.
+        </audio>
+    </section>
+
+    <!-- ===== 4. VIDEO ===== -->
+    <section id="video">
+        <h2>4. Video</h2>
+        <p>Video mô phỏng các hành tinh chuyển động quanh Mặt Trời:</p>
+        <video controls poster="video/anh-bia-video.jpg">
+            <source src="video/mo-phong-he-mat-troi.mp4" type="video/mp4">
+            Trình duyệt của bạn không hỗ trợ phát video.
+        </video>
+    </section>
+
+    <!-- ===== 5. KHUNG (IFRAME) CHỨA FILE PDF ===== -->
+    <section id="tai-lieu">
+        <h2>5. Tài liệu chi tiết (PDF)</h2>
+        <p>Tài liệu mô tả chi tiết về Hệ Mặt Trời (4 trang). Kéo thanh cuộn trong khung để đọc:</p>
+        <iframe src="pdf/he-mat-troi-chi-tiet.pdf" title="Tài liệu Hệ Mặt Trời"></iframe>
+        <p>Nếu khung không hiện, <a href="pdf/he-mat-troi-chi-tiet.pdf" target="_blank" style="color:#ffd36b">bấm vào đây để mở file PDF</a>.</p>
+    </section>
+
+    <!-- ===== 6. BẢNG: DANH SÁCH THÀNH VIÊN ===== -->
+    <section id="thanh-vien">
+        <h2>6. Danh sách thành viên và nhiệm vụ</h2>
+        <table>
+            <tr>
+                <th>STT</th>
+                <th>Họ và tên</th>
+                <th>Nhiệm vụ</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Trịnh Minh Trường (Nhóm trưởng)</td>
+                <td>Phân công công việc,iết mã HTML/CSS, kiểm tra và trình bày sản phẩm></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Nguyễn Phương Thảo</td>
+                <td>Tìm và xử lý 10 hình ảnh minh họa</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Nguyễn Ngọc Hà Anh</td>
+                <td>Chuẩn bị file âm thanh và video</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Nguyễn Quang Tú</td>
+                <td>Soạn tài liệu PDF mô tả chi tiết chủ đề</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Phạm Thái Dương</td>
+                <td>viết bài giới thiệu, tổng hợp trang web</td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>Nguyễn Trọng Hiếu</td>
+                <td>Thiết kế giao diện, hỗ trợ trưởng nhóm</td>
+            </tr>
+                <td>7</td>
+                <td>Hoàng Minh Tuệ</td>
+                <td>Kiểm tra lỗi, tối ưu hóa trang web</td>
+            </tr>
+                <td>8</td>
+                <td>Nguyễn Mai Bảo Trân</td>
+                <td>Tìm kiếm thông tin, tổng hợp nội dung</td>
+            </tr>
+                <td>9</td>
+                <td>Nguyễn Kiên Cường</td>
+                <td>Soạn thảo tài liệu, hỗ trợ nhóm</td>
+            </tr>
+                <td>10</td>
+                <td>Trần Thái Sơn</td>
+                <td>Tìm kiếm, thiết kế video</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- ===== CHÂN TRANG ===== -->
+    <footer>
+        Bài tập nhóm Tin học 12 – Chủ đề: Hệ Mặt Trời
+    </footer>
+
+</body>
+</html>
